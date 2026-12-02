@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Bharat Sharma — B.Tech student and Full-Stack Web Developer specializing in the MERN stack, Java, and core computer science fundamentals."
+  />
+  <title>Bharat Sharma | Full-Stack Developer Portfolio</title>
+
+  <!-- Google Fonts with clean system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Header & Responsive Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Bharat Sharma Home">
+        <span class="brand-mark">&lt;BS /&gt;</span>
+        <span class="brand-name">Bharat Sharma</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary Navigation">
+        <ul class="nav-list" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Me</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Technical Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle light and dark theme"
+          title="Toggle theme"
+        >
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">&#9728;</span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">&#9790;</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn nav-toggle"
+          id="nav-toggle"
+          aria-controls="nav-menu"
+          aria-expanded="false"
+          aria-label="Open navigation menu"
+        >
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Home / Hero Section -->
+    <section id="home" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Internships &amp; Full-Stack Opportunities
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Bharat Sharma</span>
+          </h1>
+          <p class="hero-subtitle">
+            B.Tech Student &amp; Full-Stack Developer (MERN Stack &amp; Java)
+          </p>
+          <p class="hero-description">
+            Building responsive, full-stack web applications with MongoDB,
+            Express.js, React, and Node.js while grounding every solution in
+            strong Computer Science fundamentals and Data Structures &amp;
+            Algorithms.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Key highlights">
+            <div class="metric-item">
+              <span class="metric-value">150+</span>
+              <span class="metric-label">DSA Problems Solved</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">Top 150</span>
+              <span class="metric-label">SIH College Level Teams</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">7.83</span>
+              <span class="metric-label">B.Tech CGPA</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Developer profile summary">
+          <div class="code-card">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="code-filename">bharat.profile.json</span>
+            </div>
+            <pre class="code-body"><code>{
+  <span class="code-key">"name"</span>: <span class="code-str">"Bharat Sharma"</span>,
+  <span class="code-key">"university"</span>: <span class="code-str">"Galgotias University"</span>,
+  <span class="code-key">"degree"</span>: <span class="code-str">"B.Tech (CGPA: 7.83)"</span>,
+  <span class="code-key">"primaryStack"</span>: [
+    <span class="code-str">"MongoDB"</span>, <span class="code-str">"Express.js"</span>,
+    <span class="code-str">"React"</span>, <span class="code-str">"Node.js"</span>
+  ],
+  <span class="code-key">"languages"</span>: [<span class="code-str">"Java"</span>, <span class="code-str">"JavaScript"</span>, <span class="code-str">"SQL"</span>],
+  <span class="code-key">"fundamentals"</span>: [<span class="code-str">"DSA"</span>, <span class="code-str">"DBMS"</span>, <span class="code-str">"OS"</span>, <span class="code-str">"OOPS"</span>],
+  <span class="code-key">"hackathon"</span>: <span class="code-str">"SIH Top 150 (College Level)"</span>
+}</code></pre>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / Introduction</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-lead">
+            Passionate about turning problem statements into clean, scalable web software.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-summary reveal">
+            <h3>Professional Summary</h3>
+            <p>
+              I am a Bachelor of Technology (B.Tech) student at
+              <strong>Galgotias University</strong> focused on full-stack web
+              development using the <strong>MERN stack</strong> (MongoDB,
+              Express.js, React, Node.js), <strong>Java</strong> programming, and
+              core computer science fundamentals including
+              <strong>DBMS</strong>, <strong>Operating Systems</strong>, and
+              <strong>Object-Oriented Programming</strong>.
+            </p>
+            <p>
+              Alongside building end-to-end web applications, I actively sharpen
+              my algorithmic thinking through Data Structures &amp; Algorithms
+              practice and collaborative hackathons.
+            </p>
+          </div>
+
+          <div class="card achievements-card reveal">
+            <h3>Key Achievements</h3>
+            <ul class="achievement-list">
+              <li class="achievement-item">
+                <span class="achievement-badge" aria-hidden="true">DSA</span>
+                <div>
+                  <h4>150+ Coding Problems Solved</h4>
+                  <p>
+                    Practiced Data Structures and Algorithms consistently to build
+                    strong problem-solving and optimization habits.
+                  </p>
+                </div>
+              </li>
+              <li class="achievement-item">
+                <span class="achievement-badge" aria-hidden="true">SIH</span>
+                <div>
+                  <h4>Smart India Hackathon (SIH) — Top 150</h4>
+                  <p>
+                    Selected among the Top 150 teams at the college level in the
+                    Smart India Hackathon.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-lead">
+            Undergraduate engineering education with strong computer science foundations.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="card timeline-card reveal">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-title">Bachelor of Technology (B.Tech)</h3>
+                <p class="timeline-org">Galgotias University</p>
+              </div>
+              <div class="timeline-meta">
+                <!-- TODO: Replace with your exact batch years (e.g., 2023 – 2027) -->
+                <span class="badge badge-outline">Duration / Graduation Year</span>
+                <span class="badge badge-accent">CGPA: 7.83</span>
+              </div>
+            </div>
+            <p class="timeline-desc">
+              Focused on full-stack web engineering, Java programming, and core
+              computer science systems.
+            </p>
+            <div class="tag-row" aria-label="Relevant coursework">
+              <span class="tag">DBMS</span>
+              <span class="tag">Operating Systems (OS)</span>
+              <span class="tag">Object-Oriented Programming (OOPS)</span>
+              <span class="tag">Data Structures &amp; Algorithms</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Technical Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-lead">
+            Technologies, languages, and core CS concepts I work with.
+          </p>
+        </div>
+
+        <!-- Interactive Filter Tabs -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter technical skills">
+          <button type="button" class="filter-btn active" data-skill-filter="all" role="tab" aria-selected="true">
+            All Skills
+          </button>
+          <button type="button" class="filter-btn" data-skill-filter="web" role="tab" aria-selected="false">
+            Web Development
+          </button>
+          <button type="button" class="filter-btn" data-skill-filter="lang-db" role="tab" aria-selected="false">
+            Languages &amp; Databases
+          </button>
+          <button type="button" class="filter-btn" data-skill-filter="cs-tools" role="tab" aria-selected="false">
+            CS Fundamentals &amp; Tools
+          </button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="card skill-card reveal" data-skill-category="web">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">{ }</span>
+              <h3>Web Development (MERN)</h3>
+            </div>
+            <p class="skill-card-desc">
+              Building responsive frontends and RESTful backend services using the MERN stack.
+            </p>
+            <div class="tag-row">
+              <span class="tag">MongoDB</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-skill-category="lang-db">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <p class="skill-card-desc">
+              Object-oriented problem solving, Data Structures &amp; Algorithms, and web scripting.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Java</span>
+              <span class="tag">JavaScript (ES6+)</span>
+              <span class="tag">SQL</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-skill-category="lang-db">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">DB</span>
+              <h3>Databases</h3>
+            </div>
+            <p class="skill-card-desc">
+              Designing relational schemas and document collections for modern web apps.
+            </p>
+            <div class="tag-row">
+              <span class="tag">MySQL</span>
+              <span class="tag">MongoDB</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-skill-category="cs-tools">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">CS</span>
+              <h3>Core CS Fundamentals</h3>
+            </div>
+            <p class="skill-card-desc">
+              Foundational engineering principles for writing reliable and maintainable software.
+            </p>
+            <div class="tag-row">
+              <span class="tag">DBMS</span>
+              <span class="tag">Operating Systems (OS)</span>
+              <span class="tag">OOPS</span>
+              <span class="tag">Data Structures &amp; Algorithms</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-skill-category="cs-tools">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">git</span>
+              <h3>Developer Tools</h3>
+            </div>
+            <p class="skill-card-desc">
+              Version control, collaborative branching workflows, and repository management.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Selected Work</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-lead">
+            Practical applications built with the MERN stack and core web technologies.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects">
+          <button type="button" class="filter-btn active" data-project-filter="all" role="tab" aria-selected="true">
+            All Projects
+          </button>
+          <button type="button" class="filter-btn" data-project-filter="mern" role="tab" aria-selected="false">
+            MERN Stack
+          </button>
+          <button type="button" class="filter-btn" data-project-filter="frontend" role="tab" aria-selected="false">
+            HTML / CSS / JS
+          </button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 from Resume -->
+          <article class="card project-card reveal" data-project-category="mern">
+            <div class="project-top">
+              <span class="badge badge-accent">Featured &bull; MERN Stack</span>
+              <span class="project-year">Full-Stack</span>
+            </div>
+            <h3 class="project-title">Full-Stack E-Commerce Web Application</h3>
+            <p class="project-desc">
+              Developed a full-stack e-commerce platform using MongoDB, Express.js,
+              React, and Node.js. Designed to support product browsing, user
+              authentication, cart management, and RESTful API integration.
+            </p>
+            <div class="tag-row">
+              <span class="tag">MongoDB</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+            </div>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="btn btn-primary btn-sm view-project-btn"
+                data-project-id="ecommerce"
+              >
+                View Details
+              </button>
+              <a
+                href="#contact"
+                class="btn btn-ghost btn-sm"
+              >
+                Request Demo / Repo
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Week 1 Personal Portfolio -->
+          <article class="card project-card reveal" data-project-category="frontend">
+            <div class="project-top">
+              <span class="badge badge-outline">Responsive UI</span>
+              <span class="project-year">Week 1 Build</span>
+            </div>
+            <h3 class="project-title">Personal Portfolio Website</h3>
+            <p class="project-desc">
+              Custom-built responsive developer portfolio created with semantic
+              HTML5, modern CSS Grid/Flexbox, and vanilla JavaScript featuring theme
+              switching, interactive filtering, project modals, and form validation.
+            </p>
+            <div class="tag-row">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Responsive Design</span>
+            </div>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="btn btn-primary btn-sm view-project-btn"
+                data-project-id="portfolio"
+              >
+                View Details
+              </button>
+              <a href="#home" class="btn btn-ghost btn-sm">
+                Live Preview
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Connect</span>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-lead">
+            Have an internship opportunity, project idea, or question? Send a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info reveal">
+            <h3>Direct Links</h3>
+            <p class="contact-note">
+              Replace the placeholder contact values below with your actual email,
+              phone number, LinkedIn, and GitHub profile URLs before publishing.
+            </p>
+
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:bharat.sharma@example.com" id="contact-email-link">
+                    bharat.sharma@example.com
+                  </a>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    id="copy-email-btn"
+                    aria-label="Copy email address"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </li>
+              <li class="contact-item">
+                <span class="contact-label">Phone</span>
+                <span class="contact-placeholder">[Your Phone Number]</span>
+              </li>
+              <li class="contact-item">
+                <span class="contact-label">LinkedIn</span>
+                <a
+                  href="https://www.linkedin.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  LinkedIn Profile (Update URL)
+                </a>
+              </li>
+              <li class="contact-item">
+                <span class="contact-label">GitHub</span>
+                <a
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub Profile (Update URL)
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="card contact-form reveal" id="contact-form" novalidate>
+            <h3>Send a Message</h3>
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                autocomplete="name"
+                required
+              />
+              <span class="field-error" id="name-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+              <span class="field-error" id="email-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Internship / Collaboration / Feedback"
+                required
+              />
+              <span class="field-error" id="subject-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+              <span class="field-error" id="message-error" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+            </button>
+
+            <div
+              class="form-status"
+              id="form-status"
+              role="status"
+              aria-live="polite"
+            ></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Bharat Sharma. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="back-to-top" id="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-accent" id="modal-category"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button
+          type="button"
+          class="icon-btn modal-close"
+          id="modal-close"
+          aria-label="Close project details"
+        >
+          &times;
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="modal-summary"></p>
+        <h4>Key Highlights</h4>
+        <ul class="modal-list" id="modal-highlights"></ul>
+        <h4>Tech Stack</h4>
+        <div class="tag-row" id="modal-stack"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
